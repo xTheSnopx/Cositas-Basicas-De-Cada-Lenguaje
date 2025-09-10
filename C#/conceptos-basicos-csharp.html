@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conceptos Básicos de C#</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #43cea2 0%, #185a9d 100%);
+            color: #333;
+            margin: 0;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            background: rgba(255,255,255,0.95);
+            border-radius: 15px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+            padding: 30px;
+        }
+        header {
+            text-align: center;
+            background: linear-gradient(45deg, #185a9d, #43cea2);
+            color: white;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 30px;
+        }
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        h2 {
+            color: #185a9d;
+            border-left: 4px solid #43cea2;
+            padding-left: 15px;
+            margin: 25px 0 15px 0;
+            font-size: 1.7em;
+        }
+        h3 {
+            color: #43cea2;
+            margin: 20px 0 10px 0;
+        }
+        .section {
+            margin-bottom: 30px;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+            background: #eaf6fb;
+        }
+        code {
+            background: #f4f4f4;
+            padding: 3px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+            color: #185a9d;
+        }
+        pre {
+            background: #2c3e50;
+            color: #ecf0f1;
+            padding: 15px;
+            border-radius: 5px;
+            overflow-x: auto;
+            margin: 10px 0;
+            border-left: 4px solid #185a9d;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .highlight {
+            background: linear-gradient(120deg, #43cea2 0%, #185a9d 100%);
+            padding: 2px 6px;
+            border-radius: 3px;
+            color: white;
+        }
+        .ejemplo {
+            background: #f9f9f9;
+            border: 1px solid #ddd;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 15px 0;
+        }
+        .ejemplo h4 {
+            color: #185a9d;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔷 Conceptos Básicos de C#</h1>
+            <p>C# - Lenguaje moderno, seguro y orientado a objetos desarrollado por Microsoft</p>
+        </header>
+        <div class="section">
+            <h2>¿Qué es C#?</h2>
+            <p><strong>C#</strong> (pronunciado "C Sharp") es un <span class="highlight">lenguaje de programación</span> moderno, orientado a objetos y desarrollado por Microsoft. Es ampliamente utilizado para crear aplicaciones de escritorio, web, móviles y videojuegos, especialmente en el ecosistema .NET.</p>
+        </div>
+        <div class="section">
+            <h2>Características principales de C#</h2>
+            <ul>
+                <li><strong>Orientado a objetos:</strong> Basado en clases y objetos.</li>
+                <li><strong>Seguro y robusto:</strong> Previene errores comunes y gestiona memoria automáticamente.</li>
+                <li><strong>Multiplataforma:</strong> Con .NET Core, funciona en Windows, Linux y Mac.</li>
+                <li><strong>Versátil:</strong> Para aplicaciones web, móviles, escritorio y juegos (Unity).</li>
+                <li><strong>Integración con .NET:</strong> Acceso a una gran biblioteca de clases y herramientas.</li>
+                <li><strong>Tipado fuerte:</strong> Los tipos de datos son estrictos y definidos.</li>
+            </ul>
+        </div>
+        <div class="section">
+            <h2>Estructura básica de un programa C#</h2>
+            <div class="ejemplo">
+                <h4>Ejemplo de programa C#:</h4>
+                <pre><code>// Archivo: Program.cs
+using System;
+
+class Program {
+    static void Main(string[] args) {
+        Console.WriteLine("¡Hola, mundo!");
+    }
+}
+</code></pre>
+            </div>
+            <ul>
+                <li><code>using System;</code>: Importa la biblioteca básica de C#.</li>
+                <li><code>class Program</code>: Define una clase llamada Program.</li>
+                <li><code>static void Main(string[] args)</code>: Método principal, punto de entrada del programa.</li>
+                <li><code>Console.WriteLine()</code>: Imprime texto en la consola.</li>
+            </ul>
+        </div>
+        <div class="section">
+            <h2>Conceptos clave de C#</h2>
+            <ul>
+                <li><strong>Variables:</strong> Almacenan datos (<code>int edad = 25;</code>)</li>
+                <li><strong>Tipos de datos:</strong> <code>int</code>, <code>double</code>, <code>bool</code>, <code>string</code>, etc.</li>
+                <li><strong>Operadores:</strong> <code>+</code>, <code>-</code>, <code>*</code>, <code>/</code>, <code>==</code>, <code>&lt;</code>, <code>&gt;</code></li>
+                <li><strong>Condicionales:</strong> <code>if</code>, <code>else</code>, <code>switch</code></li>
+                <li><strong>Bucles:</strong> <code>for</code>, <code>while</code>, <code>do-while</code></li>
+                <li><strong>Métodos:</strong> <code>void Saludar() { ... }</code></li>
+                <li><strong>Clases y objetos:</strong> <code>Persona p = new Persona();</code></li>
+            </ul>
+        </div>
+        <div class="section">
+            <h2>Ejemplo de clase en C#</h2>
+            <div class="ejemplo">
+                <h4>Clase Persona:</h4>
+                <pre><code>class Persona {
+    public string Nombre;
+    public int Edad;
+
+    // Constructor
+    public Persona(string nombre, int edad) {
+        Nombre = nombre;
+        Edad = edad;
+    }
+
+    // Método para mostrar información
+    public void MostrarInfo() {
+        Console.WriteLine($"Nombre: {Nombre}, Edad: {Edad}");
+    }
+}
+</code></pre>
+            </div>
+        </div>
+        <div class="section">
+            <h2>¿Dónde se usa C#?</h2>
+            <ul>
+                <li>Aplicaciones de escritorio (Windows Forms, WPF)</li>
+                <li>Desarrollo web (ASP.NET)</li>
+                <li>Aplicaciones móviles (Xamarin, MAUI)</li>
+                <li>Videojuegos (Unity)</li>
+                <li>Sistemas empresariales y servicios en la nube (Azure)</li>
+            </ul>
+        </div>
+        <div class="section" style="background: #f8f9fa; text-align: center;">
+            <h2>🎯 Resumen</h2>
+            <p>C# es un lenguaje moderno y potente, ideal para aprender programación y desarrollar aplicaciones profesionales en el ecosistema Microsoft y más allá.<br>
+            ¡Practica creando tus propios programas y experimenta con clases, objetos y métodos!</p>
+        </div>
+    </div>
+</body>
+</html>

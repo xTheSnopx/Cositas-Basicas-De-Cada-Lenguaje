@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conceptos Básicos de Java</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f7971e 0%, #ffd200 100%);
+            color: #333;
+            margin: 0;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            background: rgba(255,255,255,0.95);
+            border-radius: 15px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+            padding: 30px;
+        }
+        header {
+            text-align: center;
+            background: linear-gradient(45deg, #e67e22, #f1c40f);
+            color: white;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 30px;
+        }
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        h2 {
+            color: #e67e22;
+            border-left: 4px solid #f1c40f;
+            padding-left: 15px;
+            margin: 25px 0 15px 0;
+            font-size: 1.7em;
+        }
+        h3 {
+            color: #2980b9;
+            margin: 20px 0 10px 0;
+        }
+        .section {
+            margin-bottom: 30px;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+            background: #fffbe6;
+        }
+        code {
+            background: #f4f4f4;
+            padding: 3px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+            color: #e67e22;
+        }
+        pre {
+            background: #2c3e50;
+            color: #ecf0f1;
+            padding: 15px;
+            border-radius: 5px;
+            overflow-x: auto;
+            margin: 10px 0;
+            border-left: 4px solid #e67e22;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .highlight {
+            background: linear-gradient(120deg, #f6d365 0%, #fda085 100%);
+            padding: 2px 6px;
+            border-radius: 3px;
+        }
+        .ejemplo {
+            background: #f9f9f9;
+            border: 1px solid #ddd;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 15px 0;
+        }
+        .ejemplo h4 {
+            color: #e67e22;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>☕ Conceptos Básicos de Java</h1>
+            <p>Java - Un lenguaje de programación potente, versátil y orientado a objetos</p>
+        </header>
+        <div class="section">
+            <h2>¿Qué es Java?</h2>
+            <p><strong>Java</strong> es un <span class="highlight">lenguaje de programación</span> de propósito general, orientado a objetos y ampliamente utilizado para crear aplicaciones de escritorio, móviles, web y empresariales. Fue creado por Sun Microsystems en 1995 y actualmente es mantenido por Oracle.</p>
+        </div>
+        <div class="section">
+            <h2>Características principales de Java</h2>
+            <ul>
+                <li><strong>Orientado a objetos:</strong> Todo en Java se basa en clases y objetos.</li>
+                <li><strong>Portabilidad:</strong> "Escribe una vez, ejecuta en cualquier lugar" gracias a la Máquina Virtual de Java (JVM).</li>
+                <li><strong>Seguro:</strong> Incluye mecanismos para proteger datos y aplicaciones.</li>
+                <li><strong>Multiplataforma:</strong> Funciona en Windows, Linux, Mac y más.</li>
+                <li><strong>Robusto:</strong> Manejo de errores y gestión automática de memoria.</li>
+                <li><strong>Multihilo:</strong> Permite ejecutar varias tareas simultáneamente.</li>
+            </ul>
+        </div>
+        <div class="section">
+            <h2>Estructura básica de un programa Java</h2>
+            <div class="ejemplo">
+                <h4>Ejemplo de programa Java:</h4>
+                <pre><code>// Archivo: HolaMundo.java
+public class HolaMundo {
+    public static void main(String[] args) {
+        System.out.println("¡Hola, mundo!");
+    }
+}
+</code></pre>
+            </div>
+            <ul>
+                <li><code>public class HolaMundo</code>: Define una clase llamada HolaMundo.</li>
+                <li><code>public static void main(String[] args)</code>: Método principal, punto de entrada del programa.</li>
+                <li><code>System.out.println()</code>: Imprime texto en la consola.</li>
+            </ul>
+        </div>
+        <div class="section">
+            <h2>Conceptos clave de Java</h2>
+            <ul>
+                <li><strong>Variables:</strong> Almacenan datos (<code>int edad = 25;</code>)</li>
+                <li><strong>Tipos de datos:</strong> <code>int</code>, <code>double</code>, <code>boolean</code>, <code>String</code>, etc.</li>
+                <li><strong>Operadores:</strong> <code>+</code>, <code>-</code>, <code>*</code>, <code>/</code>, <code>==</code>, <code>&lt;</code>, <code>&gt;</code></li>
+                <li><strong>Condicionales:</strong> <code>if</code>, <code>else</code>, <code>switch</code></li>
+                <li><strong>Bucles:</strong> <code>for</code>, <code>while</code>, <code>do-while</code></li>
+                <li><strong>Funciones (métodos):</strong> <code>void saludar() { ... }</code></li>
+                <li><strong>Clases y objetos:</strong> <code>Persona p = new Persona();</code></li>
+            </ul>
+        </div>
+        <div class="section">
+            <h2>Ejemplo de clase en Java</h2>
+            <div class="ejemplo">
+                <h4>Clase Persona:</h4>
+                <pre><code>public class Persona {
+    String nombre;
+    int edad;
+
+    // Constructor
+    public Persona(String nombre, int edad) {
+        this.nombre = nombre;
+        this.edad = edad;
+    }
+
+    // Método para mostrar información
+    public void mostrarInfo() {
+        System.out.println("Nombre: " + nombre + ", Edad: " + edad);
+    }
+}
+</code></pre>
+            </div>
+        </div>
+        <div class="section">
+            <h2>¿Dónde se usa Java?</h2>
+            <ul>
+                <li>Aplicaciones de escritorio (Eclipse, NetBeans)</li>
+                <li>Desarrollo web (Spring, JSP, Servlets)</li>
+                <li>Aplicaciones móviles (Android)</li>
+                <li>Sistemas empresariales y bancarios</li>
+                <li>Videojuegos y simulaciones</li>
+            </ul>
+        </div>
+        <div class="section" style="background: #f8f9fa; text-align: center;">
+            <h2>🎯 Resumen</h2>
+            <p>Java es un lenguaje poderoso y versátil, ideal para aprender programación y desarrollar aplicaciones profesionales. <br>
+            ¡Practica creando tus propios programas y experimenta con clases, objetos y métodos!</p>
+        </div>
+    </div>
+</body>
+</html>
