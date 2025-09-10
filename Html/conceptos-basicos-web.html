@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conceptos Básicos de Desarrollo Web</title>
+    
+    <!-- ESTILOS CSS INTERNOS -->
+    <style>
+        /* CSS: Cascading Style Sheets - Hojas de Estilo en Cascada
+           CSS nos permite dar formato, colores, espaciado y diseño a nuestras páginas web */
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            margin-top: 20px;
+            margin-bottom: 20px;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding: 20px;
+            background: linear-gradient(45deg, #4CAF50, #45a049);
+            color: white;
+            border-radius: 10px;
+        }
+        
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+        
+        h2 {
+            color: #2c3e50;
+            border-left: 4px solid #3498db;
+            padding-left: 15px;
+            margin: 25px 0 15px 0;
+            font-size: 1.8em;
+        }
+        
+        h3 {
+            color: #e74c3c;
+            margin: 20px 0 10px 0;
+        }
+        
+        .section {
+            margin-bottom: 30px;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+        }
+        
+        .html-section {
+            background: #fff5f5;
+        }
+        
+        .css-section {
+            background: #f0f8ff;
+        }
+        
+        .js-section {
+            background: #fffacd;
+        }
+        
+        code {
+            background: #f4f4f4;
+            padding: 3px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+            color: #e74c3c;
+        }
+        
+        pre {
+            background: #2c3e50;
+            color: #ecf0f1;
+            padding: 15px;
+            border-radius: 5px;
+            overflow-x: auto;
+            margin: 10px 0;
+            border-left: 4px solid #3498db;
+        }
+        
+        .ejemplo {
+            background: #f9f9f9;
+            border: 1px solid #ddd;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 15px 0;
+        }
+        
+        .ejemplo h4 {
+            color: #8e44ad;
+            margin-bottom: 10px;
+        }
+        
+        .demo-box {
+            width: 100px;
+            height: 100px;
+            background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+            margin: 10px auto;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            transition: transform 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .demo-box:hover {
+            transform: scale(1.1) rotate(5deg);
+        }
+        
+        .button {
+            background: #3498db;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            margin: 5px;
+            transition: all 0.3s ease;
+        }
+        
+        .button:hover {
+            background: #2980b9;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+        
+        .interactive-demo {
+            text-align: center;
+            padding: 20px;
+            border: 2px dashed #3498db;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+        
+        .color-picker {
+            margin: 10px;
+        }
+        
+        ul {
+            padding-left: 20px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+        }
+        
+        .highlight {
+            background: linear-gradient(120deg, #84fab0 0%, #8fd3f4 100%);
+            padding: 2px 6px;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- HEADER: Encabezado de la página -->
+        <header>
+            <h1>🌐 Conceptos Básicos del Desarrollo Web</h1>
+            <p>HTML, CSS y JavaScript - Los tres pilares del desarrollo web frontend</p>
+        </header>
+
+        <!-- SECCIÓN HTML -->
+        <div class="section html-section">
+            <h2>📄 HTML (HyperText Markup Language)</h2>
+            
+            <p><strong>HTML</strong> es el <span class="highlight">lenguaje de marcado</span> que utilizamos para estructurar el contenido de las páginas web. Es como el esqueleto de una casa.</p>
+            
+            <h3>¿Qué hace HTML?</h3>
+            <ul>
+                <li>Define la <strong>estructura</strong> de la página web</li>
+                <li>Organiza el contenido en elementos como títulos, párrafos, listas, etc.</li>
+                <li>Crea enlaces entre páginas</li>
+                <li>Integra imágenes, videos y otros medios</li>
+                <li>Crea formularios para interactuar con los usuarios</li>
+            </ul>
+
+            <div class="ejemplo">
+                <h4>Ejemplo de estructura HTML básica:</h4>
+                <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="es"&gt;
+&lt;head&gt;
+    &lt;title&gt;Mi Página Web&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Título Principal&lt;/h1&gt;
+    &lt;p&gt;Este es un párrafo de ejemplo.&lt;/p&gt;
+    &lt;ul&gt;
+        &lt;li&gt;Elemento de lista 1&lt;/li&gt;
+        &lt;li&gt;Elemento de lista 2&lt;/li&gt;
+    &lt;/ul&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+            </div>
+
+            <h3>Elementos HTML importantes:</h3>
+            <ul>
+                <li><code>&lt;h1&gt; a &lt;h6&gt;</code> - Títulos y subtítulos</li>
+                <li><code>&lt;p&gt;</code> - Párrafos</li>
+                <li><code>&lt;div&gt;</code> - Contenedor genérico</li>
+                <li><code>&lt;span&gt;</code> - Contenedor en línea</li>
+                <li><code>&lt;img&gt;</code> - Imágenes</li>
+                <li><code>&lt;a&gt;</code> - Enlaces</li>
+                <li><code>&lt;button&gt;</code> - Botones</li>
+            </ul>
+        </div>
+
+        <!-- SECCIÓN CSS -->
+        <div class="section css-section">
+            <h2>🎨 CSS (Cascading Style Sheets)</h2>
+            
+            <p><strong>CSS</strong> es el <span class="highlight">lenguaje de estilos</span> que nos permite dar formato, color, espaciado y diseño a nuestras páginas HTML. Es como la pintura y decoración de una casa.</p>
+            
+            <h3>¿Qué hace CSS?</h3>
+            <ul>
+                <li>Controla los <strong>colores</strong> de texto, fondos y elementos</li>
+                <li>Define el <strong>tamaño y tipo de fuente</strong></li>
+                <li>Establece márgenes, espaciado y posicionamiento</li>
+                <li>Crea <strong>animaciones y efectos</strong></li>
+                <li>Hace que las páginas sean <strong>responsive</strong> (adaptables a diferentes pantallas)</li>
+            </ul>
+
+            <div class="ejemplo">
+                <h4>Ejemplo de CSS:</h4>
+                <pre><code>/* Selector para todos los párrafos */
+p {
+    color: blue;
+    font-size: 16px;
+    margin: 10px;
+}
+
+/* Selector por clase */
+.mi-clase {
+    background-color: yellow;
+    padding: 15px;
+}
+
+/* Selector por ID */
+#mi-id {
+    border: 2px solid red;
+    width: 200px;
+}</code></pre>
+            </div>
+
+            <h3>Formas de aplicar CSS:</h3>
+            <ul>
+                <li><strong>CSS Interno:</strong> Dentro del <code>&lt;style&gt;</code> en el HTML</li>
+                <li><strong>CSS Externo:</strong> En archivos separados <code>.css</code></li>
+                <li><strong>CSS Inline:</strong> Directamente en los elementos con <code>style=""</code></li>
+            </ul>
+
+            <div class="demo-box" id="demoBox">
+                ¡Hover me!
+            </div>
+            <p style="text-align: center;"><em>↑ Este cuadro tiene estilos CSS aplicados (hover para ver el efecto)</em></p>
+        </div>
+
+        <!-- SECCIÓN JAVASCRIPT -->
+        <div class="section js-section">
+            <h2>⚡ JavaScript</h2>
+            
+            <p><strong>JavaScript</strong> es el <span class="highlight">lenguaje de programación</span> que hace que nuestras páginas web sean interactivas y dinámicas. Es como el sistema eléctrico y la automatización de una casa.</p>
+            
+            <h3>¿Qué hace JavaScript?</h3>
+            <ul>
+                <li>Responde a <strong>eventos</strong> del usuario (clicks, teclas, etc.)</li>
+                <li>Modifica el contenido HTML dinámicamente</li>
+                <li>Cambia estilos CSS en tiempo real</li>
+                <li>Valida formularios</li>
+                <li>Realiza <strong>animaciones complejas</strong></li>
+                <li>Se comunica con servidores (AJAX)</li>
+                <li>Crea aplicaciones web completas</li>
+            </ul>
+
+            <div class="ejemplo">
+                <h4>Ejemplo de JavaScript:</h4>
+                <pre><code>// Función para cambiar el texto de un elemento
+function cambiarTexto() {
+    document.getElementById('miTexto').innerHTML = '¡Texto cambiado!';
+}
+
+// Función para cambiar colores
+function cambiarColor(color) {
+    document.body.style.backgroundColor = color;
+}
+
+// Event Listener - Escuchar eventos
+document.addEventListener('DOMContentLoaded', function() {
+    console.log('¡La página se ha cargado completamente!');
+});</code></pre>
+            </div>
+
+            <div class="interactive-demo">
+                <h4>🎮 Demostración Interactiva de JavaScript</h4>
+                <p id="textoDemo">Este texto puede cambiar...</p>
+                
+                <button class="button" onclick="cambiarTexto()">Cambiar Texto</button>
+                <button class="button" onclick="cambiarColor('#ff6b6b')">Fondo Rojo</button>
+                <button class="button" onclick="cambiarColor('#4ecdc4')">Fondo Azul</button>
+                <button class="button" onclick="resetearColor()">Color Original</button>
+                
+                <br><br>
+                
+                <label for="colorPicker">Elige un color de fondo:</label>
+                <input type="color" id="colorPicker" class="color-picker" onchange="cambiarColorPersonalizado()">
+                
+                <br><br>
+                
+                <button class="button" onclick="mostrarAlerta()">Mostrar Alerta</button>
+                <button class="button" onclick="contarClicks()">Contador: <span id="contador">0</span></button>
+            </div>
+
+            <h3>Conceptos importantes de JavaScript:</h3>
+            <ul>
+                <li><strong>Variables:</strong> <code>let nombre = "Juan";</code></li>
+                <li><strong>Funciones:</strong> <code>function miFuncion() { }</code></li>
+                <li><strong>Eventos:</strong> <code>onclick, onchange, onload</code></li>
+                <li><strong>DOM:</strong> Manipulación de elementos HTML</li>
+                <li><strong>Condicionales:</strong> <code>if, else, switch</code></li>
+                <li><strong>Bucles:</strong> <code>for, while</code></li>
+            </ul>
+        </div>
+
+        <!-- SECCIÓN RESUMEN -->
+        <div class="section">
+            <h2>🎯 Resumen: Los Tres Pilares del Desarrollo Web</h2>
+            
+            <div style="display: flex; justify-content: space-around; flex-wrap: wrap; margin: 20px 0;">
+                <div style="flex: 1; margin: 10px; padding: 15px; border-radius: 8px; background: #fff5f5; min-width: 250px;">
+                    <h3 style="color: #e74c3c;">📄 HTML</h3>
+                    <p><strong>Estructura</strong><br>
+                    Define QUÉ elementos tiene la página</p>
+                </div>
+                
+                <div style="flex: 1; margin: 10px; padding: 15px; border-radius: 8px; background: #f0f8ff; min-width: 250px;">
+                    <h3 style="color: #3498db;">🎨 CSS</h3>
+                    <p><strong>Presentación</strong><br>
+                    Define CÓMO se ve la página</p>
+                </div>
+                
+                <div style="flex: 1; margin: 10px; padding: 15px; border-radius: 8px; background: #fffacd; min-width: 250px;">
+                    <h3 style="color: #f39c12;">⚡ JavaScript</h3>
+                    <p><strong>Comportamiento</strong><br>
+                    Define CÓMO se comporta la página</p>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 30px; padding: 20px; background: #f8f9fa; border-radius: 10px;">
+                <h3>🚀 ¡Felicitaciones!</h3>
+                <p>Has aprendido los conceptos básicos del desarrollo web frontend. <br>
+                Con HTML, CSS y JavaScript puedes crear páginas web increíbles e interactivas.</p>
+                <p><strong>Próximos pasos:</strong> Practica creando tus propias páginas y experimenta con diferentes elementos y estilos.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT INTERACTIVO -->
+    <script>
+        // JavaScript: Aquí escribimos el código que hace que la página sea interactiva
+        
+        // Variable para contar clicks
+        let clicks = 0;
+        
+        // Función para cambiar el texto de demostración
+        function cambiarTexto() {
+            const textos = [
+                "¡Texto cambiado con JavaScript! 🎉",
+                "JavaScript es increíble 💫",
+                "Puedo cambiar este texto dinámicamente ✨",
+                "Las posibilidades son infinitas 🚀",
+                "Este texto puede cambiar..."
+            ];
+            
+            // Obtener un texto aleatorio
+            const textoAleatorio = textos[Math.floor(Math.random() * textos.length)];
+            document.getElementById('textoDemo').innerHTML = textoAleatorio;
+        }
+        
+        // Función para cambiar el color de fondo
+        function cambiarColor(color) {
+            document.body.style.background = color;
+            
+            // Mostrar mensaje temporal
+            mostrarMensaje(`Color cambiado a: ${color}`);
+        }
+        
+        // Función para resetear el color original
+        function resetearColor() {
+            document.body.style.background = 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)';
+            mostrarMensaje('Color original restaurado');
+        }
+        
+        // Función para cambiar color personalizado
+        function cambiarColorPersonalizado() {
+            const colorPicker = document.getElementById('colorPicker');
+            const colorSeleccionado = colorPicker.value;
+            document.body.style.background = colorSeleccionado;
+            mostrarMensaje(`Color personalizado: ${colorSeleccionado}`);
+        }
+        
+        // Función para mostrar alertas
+        function mostrarAlerta() {
+            const nombre = prompt('¿Cuál es tu nombre?');
+            if (nombre) {
+                alert(`¡Hola ${nombre}! 👋 Bienvenido al mundo del desarrollo web.`);
+            } else {
+                alert('¡Hola! 👋 Es genial que estés aprendiendo desarrollo web.');
+            }
+        }
+        
+        // Función contador
+        function contarClicks() {
+            clicks++;
+            document.getElementById('contador').textContent = clicks;
+            
+            if (clicks === 10) {
+                alert('¡Felicitaciones! Has hecho click 10 veces 🎉');
+            }
+        }
+        
+        // Función para mostrar mensajes temporales
+        function mostrarMensaje(mensaje) {
+            // Crear elemento de mensaje
+            const mensajeDiv = document.createElement('div');
+            mensajeDiv.textContent = mensaje;
+            mensajeDiv.style.cssText = `
+                position: fixed;
+                top: 20px;
+                right: 20px;
+                background: #2c3e50;
+                color: white;
+                padding: 10px 20px;
+                border-radius: 5px;
+                z-index: 1000;
+                animation: fadeIn 0.3s ease;
+            `;
+            
+            document.body.appendChild(mensajeDiv);
+            
+            // Eliminar mensaje después de 3 segundos
+            setTimeout(() => {
+                mensajeDiv.style.animation = 'fadeOut 0.3s ease';
+                setTimeout(() => {
+                    document.body.removeChild(mensajeDiv);
+                }, 300);
+            }, 3000);
+        }
+        
+        // Agregar estilos CSS para las animaciones de los mensajes
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes fadeIn {
+                from { opacity: 0; transform: translateX(100%); }
+                to { opacity: 1; transform: translateX(0); }
+            }
+            
+            @keyframes fadeOut {
+                from { opacity: 1; transform: translateX(0); }
+                to { opacity: 0; transform: translateX(100%); }
+            }
+        `;
+        document.head.appendChild(style);
+        
+        // Evento que se ejecuta cuando la página se carga completamente
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('🎉 ¡La página de conceptos básicos se ha cargado!');
+            console.log('💡 Abre las herramientas de desarrollo (F12) para ver este mensaje');
+            
+            // Mensaje de bienvenida después de 2 segundos
+            setTimeout(() => {
+                mostrarMensaje('¡Bienvenido a los conceptos básicos del desarrollo web! 🌟');
+            }, 2000);
+        });
+        
+        // Agregar efecto de paralaje suave al scroll
+        window.addEventListener('scroll', function() {
+            const scrolled = window.pageYOffset;
+            const parallax = document.querySelector('body');
+            const speed = scrolled * 0.5;
+            
+            // Efecto sutil de paralaje en el fondo
+            parallax.style.backgroundPosition = `center ${speed}px`;
+        });
+    </script>
+</body>
+</html>
